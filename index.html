@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Para el amor de mi vida</title>
+
+<!-- Fuentes elegantes -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* corazones fondo */
+.heart {
+  position: absolute;
+  color: #ff4d6d;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% {transform: translateY(100vh); opacity: 0;}
+  50% {opacity: 1;}
+  100% {transform: translateY(-10vh); opacity: 0;}
+}
+
+/* contenedor */
+.notepad {
+  background: #fff;
+  padding: 30px;
+  border-radius: 25px;
+  max-width: 500px;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 1.5s ease;
+}
+
+/* títulos */
+.notepad h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.notepad h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: #ff4d6d;
+  margin-top: 0;
+}
+
+/* texto */
+.notepad p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.screen {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.active { display: flex; }
+
+.password-screen {
+  flex-direction: column;
+  color: white;
+  text-align: center;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 70px);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.input-display {
+  font-size: 28px;
+  letter-spacing: 10px;
+}
+
+/* TE AMO */
+.teamo {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  text-align: center;
+  font-size: 60px;
+  color: white;
+  font-weight: bold;
+  opacity: 0;
+}
+
+/* 💘 CORAZÓN M A */
+.heart-initials {
+  position: absolute;
+  top: 10%;
+  width: 100%;
+  text-align: center;
+  font-size: 30px;
+  color: white;
+}
+
+.heart-initials span {
+  position: relative;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.heart-initials span::before {
+  content: "❤️";
+  font-size: 80px;
+  position: absolute;
+  top: -30px;
+  left: -35px;
+  z-index: -1;
+}
+</style>
+</head>
+
+<body>
+
+<!-- música -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/4W0XJxZc4fA?autoplay=1&loop=1&playlist=4W0XJxZc4fA"
+frameborder="0" allow="autoplay"></iframe>
+
+<!-- corazones -->
+<script>
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}, 300);
+</script>
+
+<!-- 💘 M A -->
+<div class="heart-initials">
+  <span>M A</span>
+</div>
+
+<!-- TE AMO -->
+<div id="loveText" class="teamo">TE AMO ❤️</div>
+
+<div id="passwordScreen" class="screen password-screen active">
+  <h2>🔒 Ingresa la contraseña</h2>
+  <div class="input-display" id="inputDisplay">••••</div>
+
+  <div class="keypad">
+    <button onclick="enterDigit('1')">1</button>
+    <button onclick="enterDigit('2')">2</button>
+    <button onclick="enterDigit('3')">3</button>
+    <button onclick="enterDigit('4')">4</button>
+    <button onclick="enterDigit('5')">5</button>
+    <button onclick="enterDigit('6')">6</button>
+    <button onclick="enterDigit('7')">7</button>
+    <button onclick="enterDigit('8')">8</button>
+    <button onclick="enterDigit('9')">9</button>
+    <div></div>
+    <button onclick="enterDigit('0')">0</button>
+    <div></div>
+  </div>
+</div>
+
+<div id="notepadScreen" class="screen">
+  <div class="notepad">
+    <h3>📅 23 de abril</h3>
+    <h4>💌 amor de mi vida</h4>
+
+    <p>
+       NUESTRO PRIMER MES MI AMOR Y HA SIDO LO MEJOR HABERTE CONOCIDO MI NIÑA ME HACES DEMASIADO FELIZ
+       ME EMOCIONA IMAGINAR LO BONITO QUE SERA TODA MI VIDA A TU LADO, GRACIAS A TI MI AMOR ME SIENTO 
+       FELIZ AGRADEZCO SIEMPRE EL HECHO DE HABERNOS CONOCIDO POR QUE FUE LO MEJOR QUE ME PUDO PASAR 
+       NUESTRO PRIMER MES Y FALTAN MUCHOS AÑOS MAS A TU LADO AMOR DE MI VIDA
+    </p>
+
+    <p>
+     QUERIA ESCRIBIRTE ESTO PARA QUE NUNCA OLVIDES LO IMPORTANTE QUE ERES PARA MI, DESDE QUE LLEGASTE 
+     A MI VIDA TODO TIENE SENTIDO LE HAZ DADO MOTIVOS A MI VIDA A CADA DIA QUE PASA MI AMOR COSA QUE
+     NO TENIA ANTES, TODO ES MAS BONITO, ERES LA PERSONA QUE ME HACE SONRERIR INCLUSO EN LOS DIAS 
+     DIFICILES, LA QUE CON UN MENSAJE PUEDE CAMBIAR MI DIA POR COMPLETO, MI AMOR ME ENCANTA TU FORMA DE SER
+     TU SONRISA, TUS OJITOS, TU CARITA, EN POCAS PALABRAS ME GUSTA TODO DE TI, A TU LADO HE APRENDIDO 
+     LO QUE ES AMAR DE VERDAD, CUIDAR, VALORAR Y AGRADECER CADA MOMENTO JUNTOS, QUIERO QUE SEPAS QUE ESTOY 
+     AQUI PARA TI SIEMPRE, EN LO BUENO Y EN LO NO TAN BUENO, CUENTAS CONMIGO PARA TODO MI AMOR, ERES UNA PARTE 
+     MUY IMPORTANTE DE MI VIDA.
+    </p>
+
+    <p>
+      MIL GRACIAS POR EXISTIR, POR ELEGIRME Y POR HACERME LA PERSONA MAS FELIZ DE ESTE MUNDO, TE AMO MAS 
+      DE LO QUE LAS PALABRAS PUEDEN EXPLICAR.
+    </p>
+
+    <p>
+      TE AMO CON TODA MI ALMA AMOR DE MI VIDA . ♡
+    </p>
+  </div>
+</div>
+
+<script>
+const correctPassword = '2126';
+let input = '';
+
+function enterDigit(digit) {
+  if (input.length < 4) input += digit;
+
+  const display = document.getElementById('inputDisplay');
+  display.textContent = input.padEnd(4, '•');
+
+  if (input.length === 4) {
+    if (input === correctPassword) {
+      document.getElementById('passwordScreen').classList.remove('active');
+      document.getElementById('notepadScreen').classList.add('active');
+
+      const love = document.getElementById('loveText');
+      love.style.opacity = 1;
+      setTimeout(() => love.style.opacity = 0, 3000);
+
+    } else {
+      alert('Contraseña incorrecta 💔');
+      input = '';
+      display.textContent = '••••';
+    }
+  }
+}
+</script>
+
+</body>
+</html>
